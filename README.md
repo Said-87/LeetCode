@@ -59,6 +59,7 @@ A collection of my solutions to LeetCode problems, created to improve my problem
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Said-87/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Said-87/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Said-87/LeetCode/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/Said-87/LeetCode/tree/master/0120-triangle) |
 ## Hash Table
 |  |
 | ------- |
@@ -231,6 +232,7 @@ A collection of my solutions to LeetCode problems, created to improve my problem
 | [0115-distinct-subsequences](https://github.com/Said-87/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/Said-87/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Said-87/LeetCode/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/Said-87/LeetCode/tree/master/0120-triangle) |
 ## Manacher
 |  |
 | ------- |
